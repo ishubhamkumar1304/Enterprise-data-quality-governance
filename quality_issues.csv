@@ -1,0 +1,8 @@
+source_row,customer_id,rule,description
+14,C012,Completeness,All required fields populated
+13,C011,Email format,Email has basic address structure
+15,C013,Region,Region belongs to approved list
+15,C013,Account status,Status belongs to approved list
+15,C013,Credit limit,"Finite, non-negative numeric credit limit"
+16,C014,Update date,Valid ISO calendar date
+3,C002,Uniqueness,One current valid record per customer ID

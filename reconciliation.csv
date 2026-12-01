@@ -1,0 +1,15 @@
+customer_id,credit_limit_source,credit_limit_master,difference,status
+C001,50000,50000,0,Matched
+C002,70000,70000,0,Matched
+C003,45000,45000,0,Matched
+C004,25000,25000,0,Matched
+C005,75000,75000,0,Matched
+C006,35000,35000,0,Matched
+C007,30000,30000,0,Matched
+C008,20000,20000,0,Matched
+C009,60000,59000,1000,Value mismatch
+C010,40000,40000,0,Matched
+C015,42000,42000,0,Matched
+C016,38000,38000,0,Matched
+C017,54000,,,Missing in master
+C018,,24000,,Missing in source

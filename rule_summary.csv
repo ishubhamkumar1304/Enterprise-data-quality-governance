@@ -1,0 +1,9 @@
+rule,passed,failed,pass_pct
+Completeness,17,1,94.44
+Identifier,18,0,100.0
+Email format,17,1,94.44
+Region,17,1,94.44
+Account status,17,1,94.44
+Credit limit,17,1,94.44
+Update date,17,1,94.44
+Uniqueness,17,1,94.44

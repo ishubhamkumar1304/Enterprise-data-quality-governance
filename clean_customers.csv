@@ -1,0 +1,14 @@
+customer_id,customer_name,email,region,account_status,credit_limit,updated_at,source_row
+C001,Aarav Mehta,aarav@example.com,North,Active,50000,2026-11-01,2
+C003,Riya Singh,riya@example.com,East,Active,45000,2026-11-03,4
+C004,Dev Patel,dev@example.com,West,Inactive,25000,2026-11-04,5
+C005,Kavya Rao,kavya@example.com,South,Active,75000,2026-11-05,6
+C006,Ishaan Gupta,ishaan@example.com,North,Active,35000,2026-11-06,7
+C007,Sana Verma,sana@example.com,East,Active,30000,2026-11-07,8
+C008,Neel Joshi,neel@example.com,South,Inactive,20000,2026-11-08,9
+C009,Ananya Das,ananya@example.com,East,Active,60000,2026-11-09,10
+C010,Om Kumar,om@example.com,North,Active,40000,2026-11-10,11
+C002,Meera Shah,meera@example.com,West,Active,70000,2026-11-12,12
+C015,Naina Kapoor,naina@example.com,South,Active,42000,2026-11-14,17
+C016,Aditya Bose,aditya@example.com,East,Active,38000,2026-11-15,18
+C017,Priya Khanna,priya@example.com,North,Active,54000,2026-11-16,19

@@ -1,0 +1,6 @@
+customer_id,customer_name,email,region,account_status,credit_limit,updated_at,source_row
+C002,Meera Shah,meera@example.com,West,Active,65000,2026-11-02,3
+C011,Arjun Sen,invalid-email,East,Active,40000,2026-11-11,13
+C012,,tara@example.com,North,Active,50000,2026-11-11,14
+C013,Tara Jain,tara.j@example.com,Central,Pending,-5000,2026-11-13,15
+C014,Vikram Roy,vikram@example.com,South,Active,30000,bad-date,16

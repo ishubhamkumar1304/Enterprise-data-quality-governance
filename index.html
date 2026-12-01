@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Quality Observatory</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<aside>
+  <a class="brand" href="#overview"><span class="logo">DQ</span><span>Quality<br><strong>Observatory</strong></span></a>
+  <div class="nav-caption">WORKSPACE</div>
+  <nav><a href="#overview">Overview</a><a href="#rules">Validation rules</a><a href="#exceptions">Exceptions</a><a href="#reconciliation">Reconciliation</a></nav>
+  <div class="aside-footer">Portfolio project<br><strong>Shubham Kumar</strong></div>
+</aside>
+<main id="overview">
+<header><div><div class="eyebrow">DATA GOVERNANCE / CUSTOMER MASTER</div><h1>Data quality overview</h1><p>Validation, exception tracking and master account reconciliation.</p></div><span class="badge"><span></span> Synthetic demo data</span></header>
+<section id="kpis" class="kpi-grid" aria-label="Key performance indicators"></section>
+<section class="panels" id="rules">
+<article class="card"><div class="card-title"><div><h2>Rule performance</h2><p>Pass rate across all source records</p></div><span class="tag">8 rules</span></div><div id="rule-bars"></div></article>
+<article class="card distribution"><div class="card-title"><div><h2>Record disposition</h2><p>Row-level validation outcome</p></div></div><div id="donut" class="donut"><div><strong id="donut-value"></strong><small>accepted</small></div></div><div class="legend" id="legend"></div><p class="note">Quality score measures individual rule outcomes. Acceptance requires passing every rule.</p></article>
+</section>
+<section class="card" id="exceptions"><div class="card-title"><div><h2>Validation exceptions</h2><p>Review failed checks by source row and rule.</p></div><label class="filter">Rule <select id="rule-filter"><option value="">All rules</option></select></label></div><div class="table-scroll"><table><thead><tr><th>Source row</th><th>Customer ID</th><th>Rule</th><th>Issue</th></tr></thead><tbody id="issue-rows"></tbody></table></div><p id="issue-count" class="note"></p></section>
+<section class="card" id="reconciliation"><div class="card-title"><div><h2>Master account reconciliation</h2><p>Compare accepted customer records with the reference master.</p></div><label class="filter">Status <select id="status-filter"><option value="">All results</option><option>Matched</option><option>Value mismatch</option><option>Missing in master</option><option>Missing in source</option></select></label></div><div class="table-scroll"><table><thead><tr><th>Customer ID</th><th>Source limit</th><th>Master limit</th><th>Difference</th><th>Status</th></tr></thead><tbody id="recon-rows"></tbody></table></div></section>
+<footer>Generated from the reproducible Python pipeline · Demonstration portfolio · No live customer records</footer>
+</main>
+</body></html>

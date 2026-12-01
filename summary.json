@@ -1,0 +1,9 @@
+{
+  "input_rows": 18,
+  "accepted_rows": 13,
+  "rejected_rows": 5,
+  "quality_score": 95.14,
+  "issue_count": 7,
+  "matched_accounts": 11,
+  "reconciliation_exceptions": 3
+}
